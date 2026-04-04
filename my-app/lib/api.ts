@@ -1,4 +1,4 @@
-export const BASE_URL = "https://tiffinproject-server.onrender.com";
+export const BASE_URL = "http://localhost:5000";
 
 export async function apiRequest(
   endpoint: string,
